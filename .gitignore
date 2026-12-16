@@ -1,0 +1,34 @@
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Generated vector database
+db/
+
+# Local documents and model files
+# ghg-protocol.pdf is public and intentionally tracked; keep other local PDFs private.
+*.pdf
+!ghg-protocol.pdf
+models/
+*.gguf
+
+# Locally downloaded/build artifacts
+*.whl
+dist/
+build/
+*.egg-info/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
